@@ -20,7 +20,7 @@ They can be found at the _Furniture_ menu on the _Architect_ tab, or by selectin
 
 ## The new Research Benches
 ![ResearchBenches](https://i.imgur.com/scoC79s.png)\
-We also made the _simple_ and _high tech research benches_ more compact, considering you'll need lots of space for your new book shelves. Remember: books on connected book shelves improve research speed. Other than that, they keep their base characteristics, including the ability to connect with a _multi-analyser_.
+We made the _simple_ and _high tech research benches_ more compact, considering you'll need lots of space for your new book shelves. Remember: books on connected book shelves improve research speed. Other than that, they keep their base characteristics, including the ability to connect with a _multi-analyser_.
 
 They can be found at the _Production_ menu on the _Architect_ tab.
 
