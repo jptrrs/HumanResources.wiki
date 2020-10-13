@@ -28,6 +28,7 @@ Those mods conflict directly with _Human Resources_, the ideas simply don't work
 * [Tech Advancing](http://steamcommunity.com/sharedfiles/filedetails/735268789): all it does is increase your research speed when you hit certain milestones. With _Human Resources_, your research speed is slower on purpose, and it only increses slightly on each book you add to your library. It's two fundamentally opposed directions. Also, the vanilla penalty for starting on tribal still applies.
 * [TechBlock](https://steamcommunity.com/sharedfiles/filedetails/?id=1970774610)
 * [Tech Sales](https://steamcommunity.com/sharedfiles/filedetails/1935360087)
+* [No Job Authors](https://steamcommunity.com/sharedfiles/filedetails/?id=2009825774)
 
 # Known Issues
 There are issues when running these mods alongside _Human Resources_ and we can't solve it on our end (or we're still working on it, and if that's the case it will be noted). They're mostly harmless, though.
