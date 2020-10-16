@@ -33,8 +33,8 @@ There's usually no techs related to the _Animal_ and _Social_ skills, so pawns s
 ### Weapon proficiency
 The weapons list is a much more straightforward process. Pawns get:
 1. **All the common weapons**, things like beer, elephant tusks and wood logs;
-2. **All basic weapons**: any weapon that isn't locked behind some technology but is at least at the same tech level as the pawn's faction (with some exceptions, mostly Royalty and other modded weapons that were patched in);
+2. **All basic weapons**, any weapon that isn't locked behind some technology but is at least at the same tech level as the pawn's faction (with some exceptions, mostly Royalty and other modded weapons that were patched in);
 3. **Weapons he knows how to craft**, according to his tech expertise;
-4. If his highest skill is _Shooting_ or _Melee_, **all ranged or melee weapons** from his tech level, respectively (or, for the player's colonists and according to the chosen settings, all weapons included in the scenario);
+4. If their highest skill is _Shooting_ or _Melee_, **all ranged or melee weapons** from their tech level, respectively (or, for the player's colonists and according to the chosen settings, all weapons included in the scenario);
 5. If he is a player's colonist and this setting is selected, **all weapons included in the scenario** (not default).
-6. If he is a NPC, the weapon he is carrying.
+6. If he spawns already equipped with a weapon, that one.
