@@ -36,7 +36,6 @@ Those mods conflict directly with _Human Resources_, the ideas simply don't work
 There are issues when running these mods alongside _Human Resources_ and we can't solve it on our end (or we're still working on it, and if that's the case it will be noted). They're mostly harmless, though.
 
 * ~~[Simple Search Bar](https://steamcommunity.com/sharedfiles/filedetails/?id=1827546987) is unable to search within our bills. We recommend using [Rimworld Search Agency](https://steamcommunity.com/sharedfiles/filedetails/?id=726479594) instead. It performs the same functions and works well.~~ Not an issue anymore, starting from version 0.16. 
-* [Techprinting](https://steamcommunity.com/sharedfiles/filedetails/?id=2100243898) (pending analysis)
 * [Ammunition](https://steamcommunity.com/sharedfiles/filedetails/?id=1892397131), [Bullet Casings](https://steamcommunity.com/sharedfiles/filedetails/?id=1508411404) & [Combat Extended](https://steamcommunity.com/sharedfiles/filedetails/?id=1631756268): learning or practicing weapons spends ammunition like crazy.
 
 If you find any issue with another mod, please report it [here](https://github.com/jptrrs/HumanResources/issues)
