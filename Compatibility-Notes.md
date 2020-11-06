@@ -5,8 +5,11 @@ You need one of those installed to run _Human Resources_ (beyond [HugsLib](https
 
 # Integrated
 We did something to comply with these mods:
+* [Ammunition](https://steamcommunity.com/sharedfiles/filedetails/?id=1892397131): disabled pawn animation when training with weapons in order to prevent ammo use during that task.
 * [Borderlands](https://steamcommunity.com/sharedfiles/filedetails/?id=1911170462): prevented weapons from being considered universally known.
+* [Bullet Casings](https://steamcommunity.com/sharedfiles/filedetails/?id=1508411404): disabled pawn animation when training with weapons in order to prevent ammo use during that task.
 * [Children, school and learning](https://steamcommunity.com/sharedfiles/filedetails/?id=1541438230): its _Study_ work type will replace ours. On the _Work_ tab, ours will be hidden even if you're using Fluffy's [Work Tab](https://steamcommunity.com/sharedfiles/filedetails/?id=725219116). Other mods that also replace that tab might still display a doubled _Study_ type, but in that case only the one from CSL will be valid.
+* [Combat Extended](https://steamcommunity.com/sharedfiles/filedetails/?id=1631756268): disabled pawn animation when training with weapons in order to prevent ammo use during that task.
 * [Go Explore](https://steamcommunity.com/sharedfiles/filedetails/1814100216): When a pawn succeds on a Research Request event, instead of your faction progressing toward the discovered tech, that is added to the pawns individual expertise. In order for the colony to benefit as a whole, he will have to write a book about it!
 * [Humanoid Alien Races](https://steamcommunity.com/sharedfiles/filedetails/?id=839005762): for compatibility reasons, only races that are marked as human-like will be treated as such. This should cover most of the race mods that use HAR
 * [Material Filter](https://steamcommunity.com/sharedfiles/filedetails/?id=1541305730): patched.
@@ -35,6 +38,6 @@ Those mods conflict directly with _Human Resources_, the ideas simply don't work
 # Known Issues
 There are issues when running these mods alongside _Human Resources_ and we can't solve it on our end (or we're still working on it, and if that's the case it will be noted). They're mostly harmless, though.
 
-* [Ammunition](https://steamcommunity.com/sharedfiles/filedetails/?id=1892397131), [Bullet Casings](https://steamcommunity.com/sharedfiles/filedetails/?id=1508411404) & [Combat Extended](https://steamcommunity.com/sharedfiles/filedetails/?id=1631756268): learning or practicing weapons spends ammunition like crazy.
+* (None at the moment!)
 
 If you find any issue with another mod, please report it [here](https://github.com/jptrrs/HumanResources/issues)
