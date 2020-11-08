@@ -39,5 +39,6 @@ Those mods conflict directly with _Human Resources_, the ideas simply don't work
 There are issues when running these mods alongside _Human Resources_ and we can't solve it on our end (or we're still working on it, and if that's the case it will be noted). They're mostly harmless, though.
 
 [comment]: * (None at the moment!)
+* [Medieval Patches](https://steamcommunity.com/sharedfiles/filedetails/?id=2177958478) causes a freeze on startup. It might be related to the fact that Medieval Times itself isn't updated to RW 1.2.
 
 If you find any issue with another mod, please report it [here](https://github.com/jptrrs/HumanResources/issues)
