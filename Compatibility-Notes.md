@@ -13,6 +13,7 @@ We did something to comply with these mods:
 * [Go Explore](https://steamcommunity.com/sharedfiles/filedetails/1814100216): When a pawn succeds on a Research Request event, instead of your faction progressing toward the discovered tech, that is added to the pawns individual expertise. In order for the colony to benefit as a whole, he will have to write a book about it!
 * [Humanoid Alien Races](https://steamcommunity.com/sharedfiles/filedetails/?id=839005762): for compatibility reasons, only races that are marked as human-like will be treated as such. This should cover most of the race mods that use HAR
 * [Material Filter](https://steamcommunity.com/sharedfiles/filedetails/?id=1541305730): patched.
+* [Medieval Patches](https://steamcommunity.com/sharedfiles/filedetails/?id=2177958478): patched.
 * [Pawnmorpher](https://steamcommunity.com/sharedfiles/filedetails/?id=1786466855): pawns on the _Escaped Morphs_  scenario know how to use all starting weapons.
 * [Polarisbloc](https://steamcommunity.com/sharedfiles/filedetails/?id=1498573216): prevented weapons from being considered universally known.
 * [Prision Labor](https://steamcommunity.com/sharedfiles/filedetails/?id=1899474310): patched.
@@ -38,7 +39,6 @@ Those mods conflict directly with _Human Resources_, the ideas simply don't work
 # Known Issues
 There are issues when running these mods alongside _Human Resources_ and we can't solve it on our end (or we're still working on it, and if that's the case it will be noted). They're mostly harmless, though.
 
-[comment]: * (None at the moment!)
-* [Medieval Patches](https://steamcommunity.com/sharedfiles/filedetails/?id=2177958478) causes a freeze on startup. It might be related to the fact that Medieval Times itself isn't updated to RW 1.2.
+* (None at the moment!)
 
 If you find any issue with another mod, please report it [here](https://github.com/jptrrs/HumanResources/issues)
