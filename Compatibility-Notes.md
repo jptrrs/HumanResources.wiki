@@ -38,6 +38,6 @@ Those mods conflict directly with _Human Resources_, the ideas simply don't work
 # Known Issues
 There are issues when running these mods alongside _Human Resources_ and we can't solve it on our end (or we're still working on it, and if that's the case it will be noted). They're mostly harmless, though.
 
-* (None at the moment!)
+[comment]: * (None at the moment!)
 
 If you find any issue with another mod, please report it [here](https://github.com/jptrrs/HumanResources/issues)
