@@ -39,6 +39,6 @@ Those mods conflict directly with _Human Resources_, the ideas simply don't work
 There are issues when running these mods alongside _Human Resources_ and we can't solve it on our end (or we're still working on it, and if that's the case it will be noted). They're mostly harmless, though.
 
 [comment]: * (None at the moment!)
-* [Prison Labor](https://steamcommunity.com/sharedfiles/filedetails/?id=1899474310): It's been patched before, but some unclear change on our side or theirs' made it impossible for prisoners to resume working on books they already started documenting. The issue is they don't receive ownership over recipes, so the unfinished books end up with no author. Last working version was [v0.15.3](https://github.com/jptrrs/HumanResources/releases/tag/v0.15.3).
+* [Prison Labor](https://steamcommunity.com/sharedfiles/filedetails/?id=1899474310): It's been patched before, but some unclear change on our side or theirs' made it impossible for prisoners to resume working on books they already started documenting. The issue is they don't receive ownership over recipes, so the unfinished books end up with no author. Last working version was [v0.15.3](https://github.com/jptrrs/HumanResources/releases/tag/v0.15.3). (reported by DarkSlayerEX and issue #96 )
 
 If you find any issue with another mod, please report it [here](https://github.com/jptrrs/HumanResources/issues)
