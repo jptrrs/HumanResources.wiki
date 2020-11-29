@@ -5,12 +5,12 @@ You need one of those installed to run _Human Resources_ (beyond [HugsLib](https
 
 # Integrated
 We did something to comply with these mods:
-* [Ammunition](https://steamcommunity.com/sharedfiles/filedetails/?id=1892397131): disabled pawn animation when training with weapons in order to prevent ammo use during that task.
+[comment]: * [Ammunition](https://steamcommunity.com/sharedfiles/filedetails/?id=1892397131): disabled pawn animation when training with weapons in order to prevent ammo use during that task.
 * [Baby and Children](https://steamcommunity.com/sharedfiles/filedetails/?id=2077704445) and [Babies and Children](https://steamcommunity.com/sharedfiles/filedetails/?id=2156451266): patched so the toy doesn't require training to equip.
 * [Borderlands](https://steamcommunity.com/sharedfiles/filedetails/?id=1911170462): prevented weapons from being considered universally known.
-* [Bullet Casings](https://steamcommunity.com/sharedfiles/filedetails/?id=1508411404): disabled pawn animation when training with weapons in order to prevent ammo use during that task.
+[comment]: * [Bullet Casings](https://steamcommunity.com/sharedfiles/filedetails/?id=1508411404): disabled pawn animation when training with weapons in order to prevent ammo use during that task.
 * [Children, school and learning](https://steamcommunity.com/sharedfiles/filedetails/?id=1541438230): its _Study_ work type will replace ours. On the _Work_ tab, ours will be hidden even if you're using Fluffy's [Work Tab](https://steamcommunity.com/sharedfiles/filedetails/?id=725219116). Other mods that also replace that tab might still display a doubled _Study_ type, but in that case only the one from CSL will be valid.
-* [Combat Extended](https://steamcommunity.com/sharedfiles/filedetails/?id=1631756268): disabled pawn animation when training with weapons in order to prevent ammo use during that task.
+[comment]: * [Combat Extended](https://steamcommunity.com/sharedfiles/filedetails/?id=1631756268): disabled pawn animation when training with weapons in order to prevent ammo use during that task.
 * [Dual Wield](https://steamcommunity.com/sharedfiles/filedetails/?id=1628211313): patched.
 * [Go Explore](https://steamcommunity.com/sharedfiles/filedetails/1814100216): When a pawn succeds on a Research Request event, instead of your faction progressing toward the discovered tech, that is added to the pawns individual expertise. In order for the colony to benefit as a whole, he will have to write a book about it!
 * [Humanoid Alien Races](https://steamcommunity.com/sharedfiles/filedetails/?id=839005762): for compatibility reasons, only races that are marked as human-like will be treated as such. This should cover most of the race mods that use HAR
