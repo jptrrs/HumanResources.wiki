@@ -32,7 +32,7 @@ We did something to comply with these mods:
 
 # Incompatible 
 Those mods conflict directly with _Human Resources_, the ideas simply don't work together. Please, don't insist.
-* [Tech Advancing](http://steamcommunity.com/sharedfiles/filedetails/735268789): all it does is increase your research speed when you hit certain milestones. With _Human Resources_, your research speed is slower on purpose, and it only increses slightly on each book you add to your library. It's two fundamentally opposed directions. Also, the vanilla penalty for starting on tribal still applies.
+* [Tech Advancing](http://steamcommunity.com/sharedfiles/filedetails/735268789): all it does is increase your research speed when you hit certain milestones. With _Human Resources_, your research speed is slower on purpose, and it increses slightly on each book you add to your library. Also, the pawn's research speed will improve accordingly when they master a technology that's more advanced than their initial faction's tech level. This superseds TechAdvancing.
 * [TechBlock](https://steamcommunity.com/sharedfiles/filedetails/?id=1970774610)
 * [Tech Sales](https://steamcommunity.com/sharedfiles/filedetails/1935360087)
 * [No Job Authors](https://steamcommunity.com/sharedfiles/filedetails/?id=2009825774): transfering knowledge through books requires a pawn to be able to resume working on a book only he knows about, therefore the mod needs the vanilla author system to work properly.
