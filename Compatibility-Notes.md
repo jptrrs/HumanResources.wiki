@@ -28,7 +28,7 @@ We did something to comply with these mods:
 * [Vanilla Storytellers Expanded - Perry Persistent](https://steamcommunity.com/sharedfiles/filedetails/?id=2149702069): made the _Man in the Coat_ know how to use his weapon.
 * [Vanilla Factions Expanded - Settlers](https://steamcommunity.com/sharedfiles/filedetails/?id=2052918119): all starting pawns on the _Bandits_ scenario know how to use all starting weapons.
 * [Weapon Tech](https://steamcommunity.com/sharedfiles/filedetails/?id=1542854752): prevented weapons from being considered universally known.
-* [ZARS Tribalism](https://steamcommunity.com/sharedfiles/filedetails/?id=1818707815) & [Production](https://steamcommunity.com/sharedfiles/filedetails/?id=1820484592): patched.
+* [ZARS Tribalism](https://steamcommunity.com/sharedfiles/filedetails/?id=1820484592) & [Production Spots](https://steamcommunity.com/sharedfiles/filedetails/?id=1818707815): patched.
 
 # Incompatible 
 Those mods conflict directly with _Human Resources_, the ideas simply don't work together. Please, don't insist.
