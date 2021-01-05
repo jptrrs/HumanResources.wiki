@@ -6,7 +6,7 @@ You need one of those installed to run _Human Resources_ (beyond [HugsLib](https
 # Integrated
 We did something to comply with these mods:
 [comment]: * [Ammunition](https://steamcommunity.com/sharedfiles/filedetails/?id=1892397131): disabled pawn animation when training with weapons in order to prevent ammo use during that task.
-* [Android Tiers](https://steamcommunity.com/sharedfiles/filedetails/?id=839005762): see [Humanoid Alien Races](#1)  
+* [Android Tiers](https://steamcommunity.com/sharedfiles/filedetails/?id=839005762): see [Humanoid Alien Races](#Humanoid-Alien-Races)  
 * [Baby and Children](https://steamcommunity.com/sharedfiles/filedetails/?id=2077704445) and [Babies and Children](https://steamcommunity.com/sharedfiles/filedetails/?id=2156451266): patched so the toy doesn't require training to equip.
 * [Borderlands](https://steamcommunity.com/sharedfiles/filedetails/?id=1911170462): prevented weapons from being considered universally known.
 [comment]: * [Bullet Casings](https://steamcommunity.com/sharedfiles/filedetails/?id=1508411404): disabled pawn animation when training with weapons in order to prevent ammo use during that task.
@@ -14,7 +14,7 @@ We did something to comply with these mods:
 [comment]: * [Combat Extended](https://steamcommunity.com/sharedfiles/filedetails/?id=1631756268): disabled pawn animation when training with weapons in order to prevent ammo use during that task.
 * [Dual Wield](https://steamcommunity.com/sharedfiles/filedetails/?id=1628211313): patched.
 * [Go Explore](https://steamcommunity.com/sharedfiles/filedetails/1814100216): When a pawn succeds on a Research Request event, instead of your faction progressing toward the discovered tech, that is added to the pawns individual expertise. In order for the colony to benefit as a whole, he will have to write a book about it!
-* (#1)[Humanoid Alien Races](https://steamcommunity.com/sharedfiles/filedetails/?id=839005762): for compatibility reasons, only races that are marked as human-like will be treated as such. This should cover most of the race mods that use HAR
+* # [Humanoid Alien Races](https://steamcommunity.com/sharedfiles/filedetails/?id=839005762): for compatibility reasons, only races that are marked as human-like will be treated as such. This should cover most of the race mods that use HAR
 * [Material Filter](https://steamcommunity.com/sharedfiles/filedetails/?id=1541305730): patched.
 * [Medieval Patches](https://steamcommunity.com/sharedfiles/filedetails/?id=2177958478): patched.
 * [Pawnmorpher](https://steamcommunity.com/sharedfiles/filedetails/?id=1786466855): pawns on the _Escaped Morphs_  scenario know how to use all starting weapons.
