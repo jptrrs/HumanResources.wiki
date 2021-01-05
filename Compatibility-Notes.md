@@ -14,7 +14,7 @@ We did something to comply with these mods:
 [comment]: * [Combat Extended](https://steamcommunity.com/sharedfiles/filedetails/?id=1631756268): disabled pawn animation when training with weapons in order to prevent ammo use during that task.
 * [Dual Wield](https://steamcommunity.com/sharedfiles/filedetails/?id=1628211313): patched.
 * [Go Explore](https://steamcommunity.com/sharedfiles/filedetails/1814100216): When a pawn succeds on a Research Request event, instead of your faction progressing toward the discovered tech, that is added to the pawns individual expertise. In order for the colony to benefit as a whole, he will have to write a book about it!
-* # [Humanoid Alien Races](https://steamcommunity.com/sharedfiles/filedetails/?id=839005762): for compatibility reasons, only races that are marked as human-like will be treated as such. This should cover most of the race mods that use HAR
+* [Humanoid Alien Races](https://steamcommunity.com/sharedfiles/filedetails/?id=839005762): for compatibility reasons, only races that are marked as human-like will be treated as such. This should cover most of the race mods that use HAR
 * [Material Filter](https://steamcommunity.com/sharedfiles/filedetails/?id=1541305730): patched.
 * [Medieval Patches](https://steamcommunity.com/sharedfiles/filedetails/?id=2177958478): patched.
 * [Pawnmorpher](https://steamcommunity.com/sharedfiles/filedetails/?id=1786466855): pawns on the _Escaped Morphs_  scenario know how to use all starting weapons.
