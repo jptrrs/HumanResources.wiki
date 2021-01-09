@@ -1,3 +1,5 @@
+
+***
 # Dependecies
 You need one of those installed to run _Human Resources_ (beyond [HugsLib](https://steamcommunity.com/workshop/filedetails/?id=818773962), of course). Why? Read the description.
 * [Research Tree](https://steamcommunity.com/sharedfiles/filedetails/1266570759)
@@ -6,29 +8,31 @@ You need one of those installed to run _Human Resources_ (beyond [HugsLib](https
 # Integrated
 We did something to comply with these mods:
 [comment]: * [Ammunition](https://steamcommunity.com/sharedfiles/filedetails/?id=1892397131): disabled pawn animation when training with weapons in order to prevent ammo use during that task.
+* [Adeptus Mechanicus: Armoury](https://steamcommunity.com/sharedfiles/filedetails/?id=1541438614): its weapon categories were integrated and forced all power weapons to require training.
 * [Android Tiers](https://steamcommunity.com/sharedfiles/filedetails/?id=839005762): see *Humanoid Alien Races*  
 * [Baby and Children](https://steamcommunity.com/sharedfiles/filedetails/?id=2077704445) and [Babies and Children](https://steamcommunity.com/sharedfiles/filedetails/?id=2156451266): patched so the toy doesn't require training to equip.
-* [Borderlands](https://steamcommunity.com/sharedfiles/filedetails/?id=1911170462): prevented weapons from being considered universally known.
+* [Borderlands](https://steamcommunity.com/sharedfiles/filedetails/?id=1911170462): some weapons will require training even if not craftable or locked behind research.
 [comment]: * [Bullet Casings](https://steamcommunity.com/sharedfiles/filedetails/?id=1508411404): disabled pawn animation when training with weapons in order to prevent ammo use during that task.
 * [Children, school and learning](https://steamcommunity.com/sharedfiles/filedetails/?id=1541438230): its _Study_ work type will replace ours. On the _Work_ tab, ours will be hidden even if you're using Fluffy's [Work Tab](https://steamcommunity.com/sharedfiles/filedetails/?id=725219116). Other mods that also replace that tab might still display a doubled _Study_ type, but in that case only the one from CSL will be valid.
 [comment]: * [Combat Extended](https://steamcommunity.com/sharedfiles/filedetails/?id=1631756268): disabled pawn animation when training with weapons in order to prevent ammo use during that task.
 * [Dual Wield](https://steamcommunity.com/sharedfiles/filedetails/?id=1628211313): patched.
 * [Go Explore](https://steamcommunity.com/sharedfiles/filedetails/1814100216): When a pawn succeds on a Research Request event, instead of your faction progressing toward the discovered tech, that is added to the pawns individual expertise. In order for the colony to benefit as a whole, he will have to write a book about it!
+* [Hospitality](https://steamcommunity.com/sharedfiles/filedetails/?id=753498552): Guests won't even consider studying, documenting or researching while visiting. They might want to train with weapons though!
 * [Humanoid Alien Races](https://steamcommunity.com/sharedfiles/filedetails/?id=839005762): for compatibility reasons, only races that are marked as human-like will be treated as such. This should cover most of the race mods that use HAR
 * [Material Filter](https://steamcommunity.com/sharedfiles/filedetails/?id=1541305730): patched.
 * [Medieval Patches](https://steamcommunity.com/sharedfiles/filedetails/?id=2177958478): patched.
-* [Pawnmorpher](https://steamcommunity.com/sharedfiles/filedetails/?id=1786466855): pawns on the _Escaped Morphs_  scenario know how to use all starting weapons.
-* [Polarisbloc](https://steamcommunity.com/sharedfiles/filedetails/?id=1498573216): prevented weapons from being considered universally known.
+* [Pawnmorpher](https://steamcommunity.com/sharedfiles/filedetails/?id=1786466855): pawns on the _Escaped Morphs_  scenario know how to use all starting weapons. The mutanite knife is universally known.
+* [Polarisbloc](https://steamcommunity.com/sharedfiles/filedetails/?id=1498573216): some weapons will require training even if not craftable or locked behind research.
 * [Recipe icons](https://steamcommunity.com/sharedfiles/filedetails/?id=1616643195): patched.
-* [RimmuNation](https://steamcommunity.com/sharedfiles/filedetails/?id=1608498683): prevented weapons from being considered universally known.
-* [Rimsenal](https://steamcommunity.com/sharedfiles/filedetails/?id=725947920): prevented weapons from being considered universally known.
+* [RimmuNation](https://steamcommunity.com/sharedfiles/filedetails/?id=1608498683): some weapons will require training even if not craftable or locked behind research.
+* [Rimsenal](https://steamcommunity.com/sharedfiles/filedetails/?id=725947920): some weapons will require training even if not craftable or locked behind research.
 * [Simple Sidearms](https://steamcommunity.com/sharedfiles/filedetails/?id=927155256): patched.
-* [Stargate](https://steamcommunity.com/sharedfiles/filedetails/?id=1998203184): prevented weapons from being considered universally known.
+* [Stargate](https://steamcommunity.com/sharedfiles/filedetails/?id=1998203184): some weapons will require training even if not craftable or locked behind research.
 * [Vanilla Factions Expanded - Insectoids](https://steamcommunity.com/sharedfiles/filedetails/?id=2149755445): all starting pawns on the _Mercenary Squad_ scenario know how to use all starting weapons.
-* [Vanilla Factions Expanded - Vikings](https://steamcommunity.com/sharedfiles/filedetails/?id=2231295285): prevented weapons from being considered universally known. 
+* [Vanilla Factions Expanded - Vikings](https://steamcommunity.com/sharedfiles/filedetails/?id=2231295285): some weapons will require training even if not craftable or locked behind research. 
 * [Vanilla Storytellers Expanded - Perry Persistent](https://steamcommunity.com/sharedfiles/filedetails/?id=2149702069): made the _Man in the Coat_ know how to use his weapon.
 * [Vanilla Factions Expanded - Settlers](https://steamcommunity.com/sharedfiles/filedetails/?id=2052918119): all starting pawns on the _Bandits_ scenario know how to use all starting weapons.
-* [Weapon Tech](https://steamcommunity.com/sharedfiles/filedetails/?id=1542854752): prevented weapons from being considered universally known.
+* [Weapon Tech](https://steamcommunity.com/sharedfiles/filedetails/?id=1542854752): some weapons will require training even if not craftable or locked behind research.
 * [ZARS Tribalism](https://steamcommunity.com/sharedfiles/filedetails/?id=1820484592) & [Production Spots](https://steamcommunity.com/sharedfiles/filedetails/?id=1818707815): patched.
 
 # Incompatible 
