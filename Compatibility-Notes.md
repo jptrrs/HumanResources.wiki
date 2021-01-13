@@ -8,7 +8,7 @@ You need one of those installed to run _Human Resources_ (beyond [HugsLib](https
 # Integrated
 We did something to comply with these mods:
 [comment]: * [Ammunition](https://steamcommunity.com/sharedfiles/filedetails/?id=1892397131): disabled pawn animation when training with weapons in order to prevent ammo use during that task.
-* [Adeptus Mechanicus: Armoury](https://steamcommunity.com/sharedfiles/filedetails/?id=1541438614): its weapon categories were integrated and forced all power weapons to require training.
+* [Adeptus Mechanicus: Armoury](https://steamcommunity.com/sharedfiles/filedetails/?id=1541438614): its weapon categories were integrated. Also, all power weapons will require training.
 * [Android Tiers](https://steamcommunity.com/sharedfiles/filedetails/?id=839005762): see *Humanoid Alien Races*  
 * [Baby and Children](https://steamcommunity.com/sharedfiles/filedetails/?id=2077704445) and [Babies and Children](https://steamcommunity.com/sharedfiles/filedetails/?id=2156451266): patched so the toy doesn't require training to equip.
 * [Borderlands](https://steamcommunity.com/sharedfiles/filedetails/?id=1911170462): some weapons will require training even if not craftable or locked behind research.
@@ -45,6 +45,7 @@ Those mods conflict directly with _Human Resources_, the ideas simply don't work
 There are issues when running these mods alongside _Human Resources_ and we can't solve it on our end (or we're still working on it, and if that's the case it will be noted). They're mostly harmless, though.
 
 [comment]: * (None at the moment!)
+* [Combat Extended](https://steamcommunity.com/sharedfiles/filedetails/?id=1631756268): Equipping weapons through the loadout bypasses the weapon restrictions.
 * [Prison Labor](https://steamcommunity.com/sharedfiles/filedetails/?id=1899474310): It's been patched before, but some unclear change on our side or theirs' made it impossible for prisoners to resume working on books they already started documenting. The issue is they don't receive ownership over recipes, so the unfinished books end up with no author. Last working version was [v0.15.3](https://github.com/jptrrs/HumanResources/releases/tag/v0.15.3). (reported by DarkSlayerEX and issue #96 )
 
 If you find any issue with another mod, please report it [here](https://github.com/jptrrs/HumanResources/issues)
