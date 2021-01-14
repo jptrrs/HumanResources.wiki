@@ -7,7 +7,6 @@ You need one of those installed to run _Human Resources_ (beyond [HugsLib](https
 
 # Integrated
 We did something to comply with these mods:
-[comment]: * [Ammunition](https://steamcommunity.com/sharedfiles/filedetails/?id=1892397131): disabled pawn animation when training with weapons in order to prevent ammo use during that task.
 * [Adeptus Mechanicus: Armoury](https://steamcommunity.com/sharedfiles/filedetails/?id=1541438614): its weapon categories were integrated. Also, all power weapons will require training.
 * [Android Tiers](https://steamcommunity.com/sharedfiles/filedetails/?id=839005762): see *Humanoid Alien Races*  
 * [Baby and Children](https://steamcommunity.com/sharedfiles/filedetails/?id=2077704445) and [Babies and Children](https://steamcommunity.com/sharedfiles/filedetails/?id=2156451266): patched so the toy doesn't require training to equip.
