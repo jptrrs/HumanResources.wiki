@@ -33,6 +33,10 @@ We did something to comply with these mods:
 * [Weapon Tech](https://steamcommunity.com/sharedfiles/filedetails/?id=1542854752): some weapons will require training even if not craftable or locked behind research.
 * [ZARS Tribalism](https://steamcommunity.com/sharedfiles/filedetails/?id=1820484592) & [Production Spots](https://steamcommunity.com/sharedfiles/filedetails/?id=1818707815): patched.
 
+# In the works
+We're currently working on this:
+* [ResearchPal - Forked](https://steamcommunity.com/sharedfiles/filedetails/?id=2351393394): the modifications in this mod brought it farther from ResearchPal than ResearchPal is from the original ResearchTree. Adapting it to accomplish the same goals will take some time. On top of that, it is still in active development, which make adapting it a risky business. Don't hold your breath!
+
 # Incompatible 
 Those mods conflict directly with _Human Resources_, the ideas simply don't work together. Please, don't insist.
 * [Tech Advancing](http://steamcommunity.com/sharedfiles/filedetails/735268789): all it does is increase your research speed when you hit certain milestones. With _Human Resources_, your research speed is slower on purpose, and it increses slightly on each book you add to your library. Also, the pawn's research speed will improve accordingly when they master a technology that's more advanced than their initial faction's tech level. This superseds TechAdvancing.
