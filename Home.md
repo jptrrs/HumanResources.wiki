@@ -17,3 +17,5 @@ For the curious.
 [Weapons Training Facilities](https://github.com/jptrrs/HumanResources/wiki/The-new-and-improved-facilities#weapon-training-facilities): this is where you learn how to use new weapons and practice with them.
 
 ### [Compatibility Notes](https://github.com/jptrrs/HumanResources/wiki/Compatibility-Notes)
+
+### [Frequently Asked Questions](https://github.com/jptrrs/HumanResources/wiki/FAQ)
