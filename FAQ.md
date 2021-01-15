@@ -1,0 +1,20 @@
+### Q: Will this thing work with mod X?
+**A:** If you're asking this, you missed an important bit on the mod description: "We simply cannot test it with every mod out there. All we can do is design for maximum compatibility and hope for the best. If you're unsure, **please give it a shot**. If you stumble on any problem, [let us know](url=https://steamcommunity.com/workshop/filedetails/discussion/2119687603/2295094308095765898/]) and we'll do what we can to fix it."
+Also, [Check the full compatibility notes for various mods](url=https://github.com/jptrrs/HumanResources/wiki/Compatibility-Notes). If the mod you're wondering is not on that list, you need to try it out for yourself.
+If you wish, you can [comission me to make any mod compatible](https://ko-fi.com/jptrrs/commissions).
+
+### Q: Will this thing work with Combat Extended?
+**A:** [Combat Extended](steamcommunity.com/sharedfiles/filedetails/?id=1631756268) is notoriously difficult to patch for. If you find any issues, please report them to its authors.
+
+### Q: I wish this mod didn't have X, can you make it optional?
+**A:** No. But you can [comission me a special version](https://ko-fi.com/jptrrs/commissions).
+
+### Q: Why do I need to use ResearchTree or ResearchPal for this?
+**A:** To put it shortly, they make Human Resources possible. Apart from the graphics, we re-purposed a number of their functions for our own needs. As stated in the description: "We could have incorporated Fluffy's code into ours, but we'd rather maintain a lean mod and give you an incentive to get to know and support his work." If you need details, you can check the patches to Reserach Tree / Pal on [this file](https://github.com/jptrrs/HumanResources/blob/master/Source/Harmony/ResearchTree_ResearchPal/ResearchTree_Patches.cs) and others on the same folder. Each time you see `CreateReversePatcher` that's a vital function we're acessing on the parent mod. Every time you see `AccessTools.Property` or `AccessTools.Field` that's some data we're fetching from it.
+
+### Q: How much does this mod slows down overall research progress?
+**A:** That depends on the settings you're playing on. By default, the research speed is modulated by the game difficulty. It is 90% from vanilla on easy, 80% on medium, 75% on rough & 70% on hard. If you turn that setting off, it defaults to 90% the speed from vanilla. But that speed is also affected by other factors: 
+* The bookshleves connected to the research bench speed up the research based on the ammount of books in store. If you have a book for every tech in the game, all those connected to the same bench, the speed buff is 20%. That's a theoretical number, of course, since you wouldn't need to perform any research if you already mastered everything. The multianalizer buff still applies and is stacked on top of that.
+* If a pawn is learning a tech that's a pre-requisite to something he already knows, the speed is doubled.
+* In vanilla, your research speed is defined by your faction's starting tech level, being much slower for tribals. In HR, the techlevel is acessed on a pawn-by-pawn basis, meaning you get the full benefit from an industrial faction when your pawn learns his first industrial tech. (and that's a new feature, still subject to balancing) 
+* Since HR changes the overall pathway between research and technology usage, you should also consider that before putting it to use the pawns must learn the techs some other pawn have spent time documenting. Those extra steps make acquiring technologies in HR a much longer process than simply researching things. Studying and Documenting techs have their own speed factors, and are also affected by the bookshelves, but are much quicker than researching. Those two tasks are more akin to a regular crafting task, with the work amount related to the cost of the involved technology. 
