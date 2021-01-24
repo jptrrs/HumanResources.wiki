@@ -1,6 +1,6 @@
 ### Q: Will this thing work with mod X?
 **A:** If you're asking this, you missed an important bit on the mod description: "We simply cannot test it with every mod out there. All we can do is design for maximum compatibility and hope for the best. If you're unsure, **please give it a shot**. If you stumble on any problem, [let us know](https://steamcommunity.com/workshop/filedetails/discussion/2119687603/2295094308095765898/]) and we'll do what we can to fix it."
-Also, [Check the full compatibility notes for various mods](url=https://github.com/jptrrs/HumanResources/wiki/Compatibility-Notes). If the mod you're wondering is not on that list, you need to try it out for yourself.
+Also, [check the full compatibility notes for various mods](url=https://github.com/jptrrs/HumanResources/wiki/Compatibility-Notes). If the mod you're wondering is not on that list, you need to try it out for yourself.
 If you wish, you can [comission me to make any mod compatible](https://ko-fi.com/jptrrs/commissions).
 
 ### Q: Will this thing work with Combat Extended?
