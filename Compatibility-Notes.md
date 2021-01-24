@@ -12,7 +12,6 @@ We did something to comply with these mods:
 * [Android Tiers](https://steamcommunity.com/sharedfiles/filedetails/?id=839005762): see *Humanoid Alien Races*  
 * [Baby and Children](https://steamcommunity.com/sharedfiles/filedetails/?id=2077704445) and [Babies and Children](https://steamcommunity.com/sharedfiles/filedetails/?id=2156451266): patched so the toy doesn't require training to equip.
 * [Borderlands](https://steamcommunity.com/sharedfiles/filedetails/?id=1911170462): some weapons will require training even if not craftable or locked behind research.
-[comment]: * [Bullet Casings](https://steamcommunity.com/sharedfiles/filedetails/?id=1508411404): disabled pawn animation when training with weapons in order to prevent ammo use during that task.
 * [Children, school and learning](https://steamcommunity.com/sharedfiles/filedetails/?id=1541438230): its _Study_ work type will replace ours. On the _Work_ tab, ours will be hidden even if you're using Fluffy's [Work Tab](https://steamcommunity.com/sharedfiles/filedetails/?id=725219116). Other mods that also replace that tab might still display a doubled _Study_ type, but in that case only the one from CSL will be valid.
 * [Dual Wield](https://steamcommunity.com/sharedfiles/filedetails/?id=1628211313): patched.
 * [Go Explore](https://steamcommunity.com/sharedfiles/filedetails/1814100216): When a pawn succeds on a Research Request event, instead of your faction progressing toward the discovered tech, that is added to the pawns individual expertise. In order for the colony to benefit as a whole, he will have to write a book about it!
@@ -34,9 +33,8 @@ We did something to comply with these mods:
 * [Weapon Tech](https://steamcommunity.com/sharedfiles/filedetails/?id=1542854752): some weapons will require training even if not craftable or locked behind research.
 * [ZARS Tribalism](https://steamcommunity.com/sharedfiles/filedetails/?id=1820484592) & [Production Spots](https://steamcommunity.com/sharedfiles/filedetails/?id=1818707815): patched.
 
-# In the works
-We're currently working on this:
-* [ResearchPal - Forked](https://steamcommunity.com/sharedfiles/filedetails/?id=2351393394): the modifications in this mod brought it farther from ResearchPal than ResearchPal is from the original ResearchTree. Adapting it to accomplish the same goals will take some time. On top of that, it is still in active development, which make adapting it a risky business. Don't hold your breath!
+[comment]: # In the works
+[comment]: We're currently working on this:
 
 # Incompatible 
 Those mods conflict directly with _Human Resources_, the ideas simply don't work together. Please, don't insist.
@@ -50,6 +48,7 @@ There are issues when running these mods alongside _Human Resources_ and we can'
 
 [comment]: * (None at the moment!)
 * [Combat Extended](https://steamcommunity.com/sharedfiles/filedetails/?id=1631756268): Equipping weapons through the loadout bypasses the weapon restrictions.
+* [Dubs Mint Menus](https://steamcommunity.com/sharedfiles/filedetails/?id=1446523594): On the mod settings menu, the option to "override research tab" must be turned off, or it will hide the ResearchTree/Pal tab and make it impossible to assign pawns to researching.
 * [Prison Labor](https://steamcommunity.com/sharedfiles/filedetails/?id=1899474310): It's been patched before, but some unclear change on our side or theirs' made it impossible for prisoners to resume working on books they already started documenting. The issue is they don't receive ownership over recipes, so the unfinished books end up with no author. Last working version was [v0.15.3](https://github.com/jptrrs/HumanResources/releases/tag/v0.15.3). (reported by DarkSlayerEX and issue #96 )
 
 If you find any issue with another mod, please report it [here](https://github.com/jptrrs/HumanResources/issues)
