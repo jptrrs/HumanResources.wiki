@@ -5,25 +5,25 @@ The game will generate a pawn's expertise when it is first spawned following the
 ### Technology expertise
 First, all technologies are classified according to their affinity with the basic skills ~~based on what kinds of things they unlock and what their descr~~ **using magic**.
 
-Primarily, the technologies a pawn gets are based on his faction's tech level. If the pawn is a player's colonist, the pool of technologies for this process might also include the faction's starting technologies, those added on the scenario or even ignore the faction tech level entirely, depending on the chosen settings.
+Primarily, the technologies a pawn gets are based on his faction's tech level. If the pawn is a player's colonist, the pool of technologies for this process might also include the faction's starting technologies, those added on the scenario or even ignore the faction tech level entirely, depending on the chosen settings. There's also an option to guess a pawn's tech level based on their background stories. Whatever options you set up for the pool composition, this only affects the set of techs the **player's pawns** can draw from. NPCs will always draw from their backstories.
 
 The base number of techs a pawn knows when he is created is:
 * Neolithic and Medieval: 3
 * Industrial: 2
 * Spacer or higher: 1
 
-If his faction is undefined, the game guesses it from the pawn's background info.
+When drafting from the background info, the number os techs is determined from their adulthood presumed tech level, and one slot (the second) is filled with a technology from their childhood. If the pawn is under age, only the childhood story matters, of course. If for whatever reason a tech level can't be determined from the pawn's backstory, the game uses their faction's. If that is also undefined, it falls back to Industrial.
 
-If his highest skill is intelectual and at least level 7, there is a chance he gets assigned one tech that's one level higher than his own.
+If their highest skill is intelectual and at least level 7, there is a chance it gets assigned one tech that's one level higher than its own (on the first slot).
 
-That number is modified by the following factors:
+That number is further modified by the following factors:
 * if the pawn's age is past half his life expectancy, +1
 * if the pawn is not an adult, according to the game's classification, -1 up to -3 (for babies)
 * if his highest skill is shooting or melee, -1 (because he gets extra weapons)
 
 Then, these slots are filled according to the pawn's skills: 
 1. A technology related to his highest skill.
-2. A technology related to his second-highest skill,
+2. A technology related to his second-highest skill or, if using the backstory, the skill most developed during childhood,
 3. From there, random technologies from the selected pool until all slots are filled.
 
 In case of a tie between skill levels, the passion levels break it.
