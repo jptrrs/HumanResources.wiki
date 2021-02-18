@@ -48,5 +48,6 @@ There are issues when running these mods alongside _Human Resources_ and we can'
 * [Combat Extended](https://steamcommunity.com/sharedfiles/filedetails/?id=1631756268): Equipping weapons through the loadout bypasses the weapon restrictions.
 * [Dubs Mint Menus](https://steamcommunity.com/sharedfiles/filedetails/?id=1446523594): On the mod settings menu, the option to "override research tab" must be turned off, or it will hide the ResearchTree/Pal tab and make it impossible to assign pawns to researching.
 * [Prison Labor](https://steamcommunity.com/sharedfiles/filedetails/?id=1899474310): It's been patched before, but some unclear change on our side or theirs' made it impossible for prisoners to resume working on books they already started documenting. The issue is they don't receive ownership over recipes, so the unfinished books end up with no author. Last working version was [v0.15.3](https://github.com/jptrrs/HumanResources/releases/tag/v0.15.3). (reported by DarkSlayerEX and issue #96 )
+* [Vanilla Factions Expanded - Mechanoids](https://steamcommunity.com/sharedfiles/filedetails/?id=2329011599&searchtext=Vanilla+Mechanoids+): the supercomputer becomes totally useless (unless you're looking for cover!).
 
 If you find any issue with another mod, please report it [here](https://github.com/jptrrs/HumanResources/issues)
