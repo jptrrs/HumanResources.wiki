@@ -30,6 +30,7 @@ We did something to comply with these mods:
 * [Simple Sidearms](https://steamcommunity.com/sharedfiles/filedetails/?id=927155256): patched.
 * [Stargate](https://steamcommunity.com/sharedfiles/filedetails/?id=1998203184): some weapons will require training even if not craftable or locked behind research.
 * [Vanilla Factions Expanded - Insectoids](https://steamcommunity.com/sharedfiles/filedetails/?id=2149755445): all starting pawns on the _Mercenary Squad_ scenario know how to use all starting weapons.
+* [Vanilla Factions Expanded - Mechanoids](https://steamcommunity.com/sharedfiles/filedetails/?id=2329011599&searchtext=Vanilla+Mechanoids+): to assign research tasks to the supercomputer, use the same pop-up menu that assigns tasks to pawns. The option will be available once the supercomputer is built. It will also require a functioning *Network Server* in order to output research.
 * [Vanilla Factions Expanded - Vikings](https://steamcommunity.com/sharedfiles/filedetails/?id=2231295285): some weapons will require training even if not craftable or locked behind research. 
 * [Vanilla Storytellers Expanded - Perry Persistent](https://steamcommunity.com/sharedfiles/filedetails/?id=2149702069): made the _Man in the Coat_ know how to use his weapon.
 * [Vanilla Factions Expanded - Settlers](https://steamcommunity.com/sharedfiles/filedetails/?id=2052918119): all starting pawns on the _Bandits_ scenario know how to use all starting weapons.
@@ -49,6 +50,5 @@ There are issues when running these mods alongside _Human Resources_ and we can'
 [comment]: * (None at the moment!)
 * [Combat Extended](https://steamcommunity.com/sharedfiles/filedetails/?id=1631756268): Equipping weapons through the loadout bypasses the weapon restrictions.
 * [Dubs Mint Menus](https://steamcommunity.com/sharedfiles/filedetails/?id=1446523594): On the mod settings menu, the option to "override research tab" must be turned off, or it will hide the ResearchTree/Pal tab and make it impossible to assign pawns to researching. Also, when placing a bill on a Study Desk or Network Terminal and the Mint Menu is open, turning on "show ingredient icons" will cause a harmless exception. That's up to Dubs to fix and I already told him about the issue.
-* [Vanilla Factions Expanded - Mechanoids](https://steamcommunity.com/sharedfiles/filedetails/?id=2329011599&searchtext=Vanilla+Mechanoids+): the supercomputer becomes totally useless (unless you're looking for cover!).
 
 If you find any issue with another mod, please report it [here](https://github.com/jptrrs/HumanResources/issues)
