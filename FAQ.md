@@ -1,6 +1,14 @@
 ### Q: How do I do X?
 **A:** Don't be lazy and [read the guide](https://github.com/jptrrs/HumanResources/wiki/Getting-Started). It's there to help you.
 
+### Q: Why can't I assign my pawn to document a certain tech he knows?
+**A:** Because you don't need to. Books are meant to allow other pawns to learn that tech, but they already have access to it when:
+* a) You already have that book in store somewhere (and there can't be duplicates),
+* b) It's a starting tech for your faction (in that case, read the next answer).
+
+### Q: How come my pawns can learn certain techs from the study desk when I don't have those books? 
+**A:** Because those are starting technologies for your faction, and they come "pre-loaded" with the Study Desk. The game would become unplayable otherwise.
+
 ### Q: My pawns ignore the research queue, even though it seems I did everything right, am I missing something?
 **A:** Chances are you're using [Dubs Mint Menus](https://steamcommunity.com/sharedfiles/filedetails/?id=1446523594) and the "override research tab" option is turned on. It's a [known issue](https://github.com/jptrrs/HumanResources/wiki/Compatibility-Notes#known-issues). Just turn it off.
 
