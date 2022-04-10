@@ -31,9 +31,12 @@ Hi-Tech Research Bench: 10 components + 250 wood/metal.
 ## Weapon Training Facilities
 
 ![WeaponTraining](https://i.imgur.com/W7lBKOr.png)\
-The _training dummy_ and the _target stand_ are the facilities for learning to use melee and ranged weapons, respectively. Any weapon will be made avaiable for this once their associated technology is unlocked (_i.e._ added to the library). There are **two** recipes: use _learn weapon_ to aquire a new proficiency and _Practice melee/shooting_ to simply improve the pawn's skill on that kind of weapon (an easy way to gain XP and keep them sharp!). Pawns must be assigned to _study_ on the work tab, and the relevant skill corresponds to the used weapon.
-
-They can be found at the _Security_ menu on the _Architect_ tab.
+The _training dummy_ and the _target stand_ are the facilities for learning to use melee and ranged weapons, respectively. They can be found at the _Security_ menu on the _Architect_ tab. Pawns must be assigned to _study_ on the work tab to use them. 
+There are **three** recipes:
+* Use _learn weapon_ to acquire a new weapon proficiency. Any weapon will be made available for this once their associated technology is unlocked (_i.e._ added to the library).
+* If you can't wait, you can use _experiment with unknown weapon_ to make your pawns try to figure out how to use some advanced weapon you haven't researched yet. It's  a long shot, the chances are slim (increasing with the intellectual skill). And if they fail, there's a chance they damage the weapon o even themselves in the process. 
+* Use _Practice melee/shooting_ to simply improve the pawn's skill on that kind of weapon. It's an easy way to gain XP and keep them sharp!
+Notice that the info for every weapon lists the tech that unlocks it, whether they are already learnable and if they require proficiency at all. Some simpler weapons and artillery, for instance, don't.
 
 **Cost to build**\
 Training Dummy: 35 textile.\
