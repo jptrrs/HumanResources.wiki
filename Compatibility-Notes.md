@@ -50,5 +50,6 @@ There are issues when running these mods alongside _Human Resources_ and we can'
 [comment]: * (None at the moment!)
 * [Combat Extended](https://steamcommunity.com/sharedfiles/filedetails/?id=1631756268): Equipping weapons through the loadout bypasses the weapon restrictions.
 * [Dubs Mint Menus](https://steamcommunity.com/sharedfiles/filedetails/?id=1446523594): On the mod settings menu, the option to "override research tab" must be turned off, or it will hide the ResearchTree/Pal tab and make it impossible to assign pawns to researching. Also, when placing a bill on a Study Desk or Network Terminal and the Mint Menu is open, turning on "show ingredient icons" will cause a harmless exception. That's up to Dubs to fix and I already told him about the issue.
+* [RimThreaded](https://steamcommunity.com/sharedfiles/filedetails/?id=2222907981): Pawns will only perform study jobs if manually forced to. This affects all tasks from Human Resources. The [issue is already being tracked](https://github.com/cseelhoff/RimThreaded/issues/669), and it seems to affect other types of jobs as well. It's up to them to fix it.
 
 If you find any issue with another mod, please report it [here](https://github.com/jptrrs/HumanResources/issues)
