@@ -1,17 +1,6 @@
 ### Q: How do I do X?
 **A:** Don't be lazy and [read the guide](https://github.com/jptrrs/HumanResources/wiki/Getting-Started). It's there to help you.
 
-### Q: Why can't I assign my pawn to document a certain tech he knows?
-**A:** Because you don't need to. Books are meant to allow other pawns to learn that tech, but they already have access to it when:
-* a) You already have that book in store somewhere (and there can't be duplicates),
-* b) It's a starting tech for your faction (in that case, read the next answer).
-
-### Q: How come my pawns can learn certain techs from the study desk when I don't have those books? 
-**A:** Because those are starting technologies for your faction, and they come "pre-loaded" with the Study Desk. The game would become unplayable otherwise.
-
-### Q: My pawns ignore the research queue, even though it seems I did everything right, am I missing something?
-**A:** Chances are you're using [Dubs Mint Menus](https://steamcommunity.com/sharedfiles/filedetails/?id=1446523594) and the "override research tab" option is turned on. It's a [known issue](https://github.com/jptrrs/HumanResources/wiki/Compatibility-Notes#known-issues). Just turn it off.
-
 ### Q: Will this thing work with mod X?
 **A:** If you're asking this, you missed an important bit on the mod description: "We simply cannot test it with every mod out there. All we can do is design for maximum compatibility and hope for the best. If you're unsure, **please give it a shot**. If you stumble on any problem, [let us know](https://steamcommunity.com/workshop/filedetails/discussion/2119687603/2295094308095765898/]) and we'll do what we can to fix it."
 Also, [check the full compatibility notes for various mods](https://github.com/jptrrs/HumanResources/wiki/Compatibility-Notes). If the mod you're wondering is not on that list, you need to try it out for yourself.
@@ -32,3 +21,21 @@ If you wish, you can [comission me to make any mod compatible](https://ko-fi.com
 * If a pawn is learning a tech that's a pre-requisite to something he already knows, the speed is doubled.
 * In vanilla, your research speed is defined by your faction's starting tech level, being much slower for tribals. In HR, the techlevel is acessed on a pawn-by-pawn basis, meaning you get the full benefit from an industrial faction when your pawn learns his first industrial tech. (and that's a new feature, still subject to balancing) 
 * Since HR changes the overall pathway between research and technology usage, you should also consider that before putting it to use the pawns must learn the techs some other pawn have spent time documenting. Those extra steps make acquiring technologies in HR a much longer process than simply researching things. Studying and Documenting techs have their own speed factors, and are also affected by the bookshelves, but are much quicker than researching. Those two tasks are more akin to a regular crafting task, with the work amount related to the cost of the involved technology.
+
+### Q: Why can't I assign my pawn to document a certain tech he knows?
+**A:** Because you don't need to. Books are meant to allow other pawns to learn that tech, but they already have access to it when:
+* a) You already have that book in store somewhere (and there can't be duplicates),
+* b) It's a starting tech for your faction (in that case, read the next answer).
+
+### Q: How come my pawns can learn certain techs from the study desk when I don't have those books? 
+**A:** Because those are starting technologies for your faction, and they come "pre-loaded" with the Study Desk. The game would become unplayable otherwise.
+
+### Q: My pawns ignore the research queue, even though it seems I did everything right, am I missing something?
+**A:** Chances are you're using [Dubs Mint Menus](https://steamcommunity.com/sharedfiles/filedetails/?id=1446523594) and the "override research tab" option is turned on. It's a [known issue](https://github.com/jptrrs/HumanResources/wiki/Compatibility-Notes#known-issues). Just turn it off.
+
+### Q: I'm getting this error message, what does it mean?
+_[HumanResources] No relevant skills could be calculated for X. It won't be known by anyone._
+
+**A:** This isn't an error, just a warning (hence, yellow). It means just what it says: the mod wasn't able to match those research projects with any skills, meaning no pawn will ever **spawn** knowing one of those. But that's all, **you can still research and learn those techs**. No patches required.
+
+The skill-matching process isn't an exact science, it relies on figuring out what kinds of recipes and other things the research project unlocks, and it even reads through their description in search of keywords. When it comes to modded techs, it can easily come out empty-handed because mods are unpredictable. But since it doesn't impair any functionality, that's not really a big deal. If you really, really want an specific modded tech to be included at knowledge-generation, let me know what skill should it be attached to and send me a link to its mod. I'll try to include that in any upcoming mod update.
