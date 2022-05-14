@@ -6,6 +6,8 @@ In order to **learn** a technology, pawns must be assigned to _Study_ on the wor
 
 When it comes to **writing books**, the pawn must also be assigned to _Study_ on the work tab and, obviously, he must know the desired tech already.
 
+**Study Desks are limited to industrial-age or lower techs.** For space-age or higher techs, use the [_Network Terminal_](#the-network-terminal).  
+
 They can be found at the _Production_ menu on the _Architect_ tab.
 
 **Cost to build:** 25 steel + 75 wood/metal.
@@ -20,7 +22,7 @@ They can be found at the _Furniture_ menu on the _Architect_ tab, or by selectin
 
 ## The Network Terminal
 ![Network Terminal](https://i.imgur.com/zSxMyeW.png)\
-This is the space-age replacement of the _Study Desk_, used to study and document technologies beyond the industrial era. It depends on a _Network Server_ to work, but the connection is wireless, so they don't need to be located on the same room. For studying or documenting, it operates just like the _study desk_. But the terminal is also the gateway to upload techs to the cloud, using the _scan books and drives_ recipe. This can be used to transfer the contents of both books and drives you might own. Notice that this process consumes the hard drives, but leaves the books intact (which makes the book some sort of "physical hard-copy" of a digitally-archived tech). Also, notice that physical and digitally archived techs can be differentiated at the Tech tree by a book or cloud icon.
+This is the space-age replacement of the _Study Desk_, used to study and document technologies beyond the industrial era. It's more efficient, but instead of bookshelves it requires a [_Network Server_](#the-network-server) to work. The connection is wireless, though, so the server doesn't need to be located on the same room as the terminal. For studying or documenting, it operates just like the _study desk_. But the terminal is also the gateway for uploading to the cloud techs contained in both books and drives you might own, using the _scan books and drives_ recipe. Notice that this process consumes the hard drives, but leaves the books intact (which makes the book some sort of "physical hard-copy" of a digitally-archived tech). Also, notice that physical and digitally archived techs can be differentiated at the Tech tree by a book or cloud icon.
 
 They can be built after discovering _Microelectronics_ and can be found at the _Production_ menu on the _Architect_ tab.
 
