@@ -18,6 +18,19 @@ They can be found at the _Furniture_ menu on the _Architect_ tab, or by selectin
 
 **Cost to build:** 110 wood.
 
+## The Network Server
+The server replaces the bookshelf, except it doesn't store physical items. All input and output is done through the terminal. In terms of capacity, the server doesn't really have a limit, a single machine will be enough to hold all colony knowledge. It's your own cloud storage! Having backup servers might be useful, though, since having your last server destroyed still wipes out all your cloud data. You don't need to worry about managing copies of 
+each technology, though, the servers automatically mirror each other.
+Also, it requires power to function.
+
+It can be built after discovering _Microelectronics_; and can be found at the _Production_ menu on the _Architect_ tab, or by selecting a _network terminal_ or _high tech research bench_.
+
+**Cost to build:** 
+30 steel,
+20 plasteel,
+10 gold,
+8 components.
+
 ## The new Research Benches
 ![ResearchBenches](https://i.imgur.com/scoC79s.png)\
 We made the _simple_ and _high tech research benches_ more compact, considering you'll need lots of space for your new book shelves. Remember: books on connected book shelves improve research speed. Other than that, they keep their base characteristics, including the ability to connect with a _multi-analyser_.
