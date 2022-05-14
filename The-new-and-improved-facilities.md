@@ -1,8 +1,8 @@
 ## The Study Desk
 ![StudyDesk](https://i.imgur.com/ZivxfT4.png)\
-This is where your pawns will acquire knowledge, using the _study technology_ recipe, and also output their own expertise into books, using the _document technology_ recipe. You can select which knowledge will be studied or documented on the ingredients panel. Both tasks are governed by the pawn's _intellectual_ skill and the time it takes to complete them depends on the technology complexity.
+This is where your pawns will acquire knowledge, using the _study technology_ recipe, and also output their own expertise into books, using the _document technology_ recipe. You can select which knowledge will be studied or documented on your colonists individual Tech tab. Both tasks are governed by the pawn's _intellectual_ skill and the time it takes to complete them depends on the technology complexity.
 
-In order to **learn** a technolgy, pawns must be assigned to _Study_ on the work tab, the correspondent book must be available on your library and the pawn must already know all parent techs.
+In order to **learn** a technology, pawns must be assigned to _Study_ on the work tab, the correspondent book must be available on your library and the pawn must already know all parent techs.
 
 When it comes to **writing books**, the pawn must also be assigned to _Study_ on the work tab and, obviously, he must know the desired tech already.
 
@@ -12,18 +12,30 @@ They can be found at the _Production_ menu on the _Architect_ tab.
 
 ## The Bookshelf
 ![BookShelf](https://i.imgur.com/uOLvVV4.png)\
-Books you buy or write yourself will only count as unlocked technologies when they're stored on a _bookshelf_. These constitute your library, and you should take good care of them. After all, a destroyed book means literally lost knowledge! Each shelf can store up to 12 books, and they link with research benches and study desks to improve researching and studying speed. This boost isn't a fixed and linear number, though. It depends on how many books your library holds on total, and the more books you have, the smaller the buff each book gives.
+Books you buy or write yourself will only count as unlocked technologies when they're stored on a _bookshelf_. These constitute your library, and you should take good care of them. After all, a destroyed book means literally lost knowledge! Each shelf can store up to 10 books (but that number will increase if you're using mods that add more techs), and they link with research benches and study desks to improve researching and studying speed. This boost isn't a fixed and linear number, though. It depends on how many books your library holds on total, and the more books you have, the smaller the buff each book gives (it will also depend on how many techs there are in total).
 
 They can be found at the _Furniture_ menu on the _Architect_ tab, or by selecting a _study desk_ or _research bench_.
 
 **Cost to build:** 110 wood.
 
+## The Network Terminal
+![Network Terminal](https://i.imgur.com/zSxMyeW.png)\
+This is the space-age replacement of the _Study Desk_, used to study and document technologies beyond the industrial era. It depends on a _Network Server_ to work, but the connection is wireless, so they don't need to be located on the same room. For studying or documenting, it operates just like the _study desk_. But the terminal is also the gateway to upload techs to the cloud, using the _scan books and drives_ recipe. This can be used to transfer the contents of both books and drives you might own. Notice that this process consumes the hard drives, but leaves the books intact (which makes the book some sort of "physical hard-copy" of a digitally-archived tech). Also, notice that physical and digitally archived techs can be differentiated at the Tech tree by a book or cloud icon.
+
+They can be built after discovering _Microelectronics_ and can be found at the _Production_ menu on the _Architect_ tab.
+
+**Cost to build:** 
+50 steel,
+100 metallic,
+5 components.
+
 ## The Network Server
-The server replaces the bookshelf, except it doesn't store physical items. All input and output is done through the terminal. In terms of capacity, the server doesn't really have a limit, a single machine will be enough to hold all colony knowledge. It's your own cloud storage! Having backup servers might be useful, though, since having your last server destroyed still wipes out all your cloud data. You don't need to worry about managing copies of 
-each technology, though, the servers automatically mirror each other.
+![Network Server](https://i.imgur.com/raaQGtF.png)\
+The server replaces the bookshelf, except it doesn't store physical items. All input and output is done through the terminal. In terms of capacity, the server doesn't really have a limit: a single machine will be enough to hold all colony knowledge. It's your own cloud storage! Having backup servers might be useful, though, since having your last server destroyed still wipes out all the stored data. You don't need to worry about managing copies of 
+each technology, though, the servers automatically mirror each other (even between settlements).
 Also, it requires power to function.
 
-It can be built after discovering _Microelectronics_; and can be found at the _Production_ menu on the _Architect_ tab, or by selecting a _network terminal_ or _high tech research bench_.
+It can be built after discovering _Microelectronics_ and can be found at the _Misc_ menu on the _Architect_ tab.
 
 **Cost to build:** 
 30 steel,
