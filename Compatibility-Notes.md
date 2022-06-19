@@ -3,6 +3,7 @@
 # Dependecies
 You need one of those installed to run _Human Resources_ (beyond [HugsLib](https://steamcommunity.com/workshop/filedetails/?id=818773962), of course). Why? Read the description.
 * [Research Tree](https://steamcommunity.com/sharedfiles/filedetails/1266570759)
+* [Research Tree (unofficial port to RW 1.3)](https://steamcommunity.com/sharedfiles/filedetails/?id=2608058938)
 * [Research Pal](https://steamcommunity.com/sharedfiles/filedetails/946390822)
 * [ResearchPal - Forked](https://steamcommunity.com/sharedfiles/filedetails/?id=2351393394)
 
