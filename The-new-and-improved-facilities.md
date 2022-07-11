@@ -4,9 +4,7 @@ This is where your pawns will acquire knowledge, using the _study technology_ re
 
 In order to **learn** a technology, pawns must be assigned to _Study_ on the work tab, the correspondent book must be available on your library and the pawn must already know all parent techs.
 
-When it comes to **writing books**, the pawn must also be assigned to _Study_ on the work tab and, obviously, he must know the desired tech already.
-
-Note that you only need to document research projects you haven't started the game with; starting techs are automatically considered documented.
+When it comes to **writing books**, the pawn must also be assigned to _Study_ on the work tab and, obviously, he must know the desired tech already. Note that you only need to document research projects you haven't started the game with; starting techs are automatically considered documented.
 
 **Study Desks are limited to industrial-age or lower techs.** For space-age or higher techs, use the [_Network Terminal_](#the-network-terminal).  
 
